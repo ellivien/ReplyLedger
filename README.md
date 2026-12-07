@@ -77,6 +77,8 @@ See [SECURITY.md](SECURITY.md) for the full privacy boundary.
 
 The build is ad-hoc signed for local use. Public binary distribution may require an Apple Developer ID signature and notarisation. Publishing the source and allowing users to build locally avoids pretending that an ad-hoc signature is a notarised release.
 
+The repository maintainer can run `Publish ReplyLedger.command` locally to authenticate with GitHub, create or update the public repository and apply the project's discovery topics. The script uses GitHub's own browser login and contains no token.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
