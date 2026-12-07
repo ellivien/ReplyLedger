@@ -1,0 +1,13 @@
+Hello,
+
+Thank you for requesting the welcome pack.
+
+You can access the current files and setup instructions here:
+
+https://example.com/welcome-pack
+
+Please begin with README-FIRST.txt and keep an untouched backup before customising anything.
+
+Kind regards,
+
+Your name

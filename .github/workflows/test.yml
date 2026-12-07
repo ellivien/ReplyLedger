@@ -1,0 +1,32 @@
+name: Test and build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build the macOS app
+        run: npm run build
+
+      - name: Verify the packaged app
+        run: |
+          verify_dir="$(mktemp -d)"
+          ditto -x -k dist/ReplyLedger-macOS.zip "$verify_dir"
+          codesign --verify --deep --strict "$verify_dir/ReplyLedger.app"

@@ -1,0 +1,22 @@
+{
+  "appName": "ReplyLedger",
+  "bundleIdentifier": "org.replyledger.macos",
+  "tracker": {
+    "enabled": true,
+    "sheetName": "Sent Replies",
+    "headers": ["Reply", "Email Address", "Date Sent"],
+    "filePrompt": "Choose your ReplyLedger Numbers file. Only the Sent Replies sheet will be updated."
+  },
+  "replies": [
+    {
+      "title": "Welcome pack",
+      "slug": "welcome-pack",
+      "trackerLabel": "Welcome pack"
+    },
+    {
+      "title": "Follow-up information",
+      "slug": "follow-up",
+      "trackerLabel": "Follow-up information"
+    }
+  ]
+}
